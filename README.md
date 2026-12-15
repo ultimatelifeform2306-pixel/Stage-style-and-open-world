@@ -42,4 +42,6 @@ Open `intro.html` and tap to start. It is one self-contained file (all pictures 
 
 The poster (`art/intro/poster.jpg`) is always shown whole at full screen height; any extra width is filled with a blurred copy of it. Its own text is cut out of it (`t-newdanger.png`, `t-2025.png`, `t-swirl.png`, `t-kenos.png`) over a text-free copy (`kenos-wide.jpg`, patched from the square art `kenos.jpg`): NEW DANGER drops in letter by letter, the swirl sweeps in, 2025 slams, KENOS punches up, then the real poster crossfades in, so that frame is an exact copy of the poster. Then the whole board snaps purple, the poster slides left and "KANEL GANG PRODUCTION" lands on the right. All sounds are made in the browser.
 
+`kenos-intro.mp4` is the same intro as a video (1920x1080, 30 fps, 13 s, with sound) to save or share. Remake it after changing the page with `node art/intro/tools/render_video.js` (needs ffmpeg): it steps the page one frame at a time on a fake clock, so every frame is exact, and renders the sound effects at the moments the page plays them.
+
 To rebuild after changing a picture or the page: `pip install pillow numpy scipy`, then `python3 art/intro/tools/cut_text.py` (cuts the text pieces) and `python3 art/intro/tools/build_intro.py` (writes `intro.html` from `art/intro/tools/intro.src.html`).
